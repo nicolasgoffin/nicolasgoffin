@@ -1,76 +1,62 @@
 # Nicolas Goffin
 
-**Administrateur système & réseau — orienté Linux**
+**Administrateur système & réseau — orienté Cloud**
 
-📍 Liège, Belgique · 🔗 [LinkedIn](https://be.linkedin.com/in/goffinnicolas) · 🐙 [GitHub](https://github.com/nicolasgoffin) · 🇬🇧 [English version](CV.en.md)
+📍 Liège, Belgique · 🔗 [LinkedIn](https://be.linkedin.com/in/goffinnicolas) | 🇬🇧 [English version](CV.en.md)
 
 ---
 
 ## `$ whoami`
 
 ```text
-nicolas — sysadmin qui construit, casse et documente sa propre infrastructure.
+nicolas — network & system admin — powershell, bash & python coder — devops en devenir
 ```
 
-Je suis administrateur système et réseau, avec une forte orientation Linux : j'utilise Linux depuis 1999. J'ai commencé par le réseau et la virtualisation (Cisco, Juniper, VMware, Hyper-V, Windows Server). Aujourd'hui, je gère seul ma propre infrastructure Linux en production : pare-feu, DNS chiffré, messagerie, services de fichiers, supervision et packaging.
+_**Je suis administrateur système et réseau, avec une forte orientation Cloud :**_
 
-J'apprends en pratiquant et je documente tout ce que j'apprends. J'ai aussi été formateur, et c'est une activité que je veux reprendre : rendre Linux et le réseau accessibles à celles et ceux qui débutent.
+#### Linux depuis 1999
 
----
+```text
+$ ls -R ./distributions
+#debian #ubuntu #kali #kicksecure #fedora
+$ ls -R ./compétences
+#bash #zsh #vi #nano #neovim #ssh #ext4 #btrfs #nginx #bind #unbound #samba #ufw #firewalld #firehol #netplan #quotas #niri #noctalia #sway
+```
 
-## `$ ls -R ~/competences`
+### Systèmes
 
-### 🐧 Linux — depuis 1999
+#### Windows
 
-#### Distributions
+##### Client
 
-`#Fedora` `#RHEL` `#Debian` `#Ubuntu` `#Kali` `#Kicksecure` `#NixOS`
+```text
+$ ls ./versions
+#windows-2000 #windows-xp #windows-vista #windows-7 #windows-8 #windows-10
+$ ls ./compétences
+#miseendomaine #cmd #powershell
+```
 
-#### Système
+##### Server
 
-`#systemd` `#SELinux` `#Bash` `#LVM` `#ext4` `#quotas` `#journald`
+```text
+$ ls ./versions
+#windows-2008 #windows-2012R2
+$ ls -R ./compétences
+#ntfs #activedirectory #gpo #dns #fileserver #dfs #wsus
+```
 
-#### Réseau
+### Virtualisation & conteneurs
 
-`#Netplan` `#nftables` `#firewalld` `#iptables` `#FireHOL` `#UFW` `#ipset`
+### Réseau (Appliances)
 
-#### DNS
+```text
+  $ ls ./ios
+  #cisco #netscreen #junos
+  ls -R ./compétences
+  #switching #routing #firewalling #stp #vpn #ssl
+```
 
-`#Unbound` `#DNSSEC` `#dnscrypt-proxy` `#DoH` `#DoT` `#Cloudflare`
-
-#### Messagerie
-
-`#Exim` `#relais-SMTP` `#SPF` `#DKIM` `#DMARC`
-
-#### Services
-
-`#nginx` `#reverse-proxy` `#Samba` `#SMB3` `#vsftpd` `#FTPES` `#Cockpit` `#Webmin`
-
-#### Packaging
-
-`#RPM` `#mock` `#rpmlint` `#COPR` `#dnf` `#apt` `#dpkg`
-
-### 🌐 Réseau
-
-#### Routage & commutation
-
-`#Cisco-IOS` `#Juniper-JunOS` `#CML`
-
-#### Pare-feu matériels
-
-`#Juniper-NetScreen` `#VPN` `#SSL`
-
-### 📈 Supervision
-
-#### Métriques & tableaux de bord
-
-`#Prometheus` `#node_exporter` `#postgres_exporter` `#Grafana`
-
-#### Supervision d'infrastructure
-
-`#Zabbix`
-
-### 📦 Virtualisation & conteneurs
+## 📦 Virtualisation & conteneurs
 
 #### Hyperviseurs
 
@@ -139,6 +125,7 @@ Branch: auto-hebergement / la25mheure.org
 
     Infrastructure Linux auto-hébergée — projet personnel
 ```
+
 - J'ai conçu et j'exploite un **serveur Fedora** avec SELinux en mode enforcing. Il héberge un blog IT pour débutants (« Linux pour tous ») et plusieurs projets personnels.
 - J'ai mis en place une **chaîne DNS respectueuse de la vie privée** : Unbound en résolveur récursif avec DNSSEC, relayé vers dnscrypt-proxy en DoH. Le filtrage des publicités et des traqueurs utilise les listes HaGeZi.
 - J'ai construit un **pare-feu FireHOL** adossé à des ipsets mis à jour automatiquement (FireHOL, DShield).
@@ -154,6 +141,7 @@ Branch: apprentissage
 
     Formation continue en autodidacte
 ```
+
 - **DevOps** : Docker, Podman, Kubernetes (depuis 2026)
 - Programmation **Python** (depuis 2025)
 - **Ingénierie assistée par IA** avec Claude Code (depuis 2025)
@@ -165,6 +153,7 @@ Branch: communaute
 
     Bénévole — « Li P'tite Buweye », centre d'accueil de jour pour personnes sans abri (Namur)
 ```
+
 - Accueil et accompagnement de personnes sans abri.
 
 ```text
@@ -173,6 +162,7 @@ Branch: inforius
 
     IT Support Consultant — Bruxelles-Propreté, pour Inforius SPRL (Bruxelles)
 ```
+
 - Assistance et dépannage des utilisateurs.
 - Déploiement de postes de travail.
 - Création de groupes de sécurité pour le DFS (Active Directory).
@@ -185,6 +175,7 @@ Branch: stage
 
     Stage d'insertion — Clinique et Maternité Sainte-Élisabeth (Namur)
 ```
+
 - Recherche, documentation et mise en place de la mise à jour d'applications tierces (Flash, Java…) via **WSUS** et WSUS Package Publisher.
 
 ```text
@@ -193,6 +184,7 @@ Branch: helpdesk
 
     Agent technique en call center — Win S.A. (Namur)
 ```
+
 - Dépannage à distance sur Cisco CallManager.
 
 ```text
@@ -201,6 +193,7 @@ Branch: technobel
 
     Support informatique et formateur TIC — Technobel (Lessive, Ciney)
 ```
+
 - Gestion du parc informatique et du réseau.
 - Création de sites web pour les projets de l'entreprise.
 - **Formateur en TIC et en création de sites web.** J'adaptais le contenu au niveau de chaque apprenant, je rédigeais les supports de cours et je concevais les exercices d'évaluation des compétences.
@@ -209,35 +202,35 @@ Branch: technobel
 
 ## `$ ls ~/certifications`
 
-| Certification | Statut |
-|---|---|
-| MCSA Windows Server 2012 — 70-410, 70-411 | ✅ Obtenue |
-| Hyper-V 2012 R2 & System Center VMM — 74-409 | ✅ Obtenue |
-| Cisco CCNA Routing & Switching — 200-120 | ⏳ Expirée. Préparation du **CCNA 200-301** en cours |
-| Microsoft Azure | 🎯 Prochain objectif |
+| Certification                                | Statut                                               |
+| -------------------------------------------- | ---------------------------------------------------- |
+| MCSA Windows Server 2012 — 70-410, 70-411    | ✅ Obtenue                                           |
+| Hyper-V 2012 R2 & System Center VMM — 74-409 | ✅ Obtenue                                           |
+| Cisco CCNA Routing & Switching — 200-120     | ⏳ Expirée. Préparation du **CCNA 200-301** en cours |
+| Microsoft Azure                              | 🎯 Prochain objectif                                 |
 
 ---
 
 ## `$ history | grep formation`
 
-| Année | Formation |
-|---|---|
-| 2013–2014 | **Cloud Specialist** : Technobel, Ciney (200 jours : bases systèmes et réseaux, puis cloud) |
-| 2010 | Musique assistée par ordinateur (MAO) : Signal Flow, Liège |
-| 2005–2006 | **Cisco CCNA** : Technothèque, Liège |
+| Année     | Formation                                                                                                            |
+| --------- | -------------------------------------------------------------------------------------------------------------------- |
+| 2013–2014 | **Cloud Specialist** : Technobel, Ciney (200 jours : bases systèmes et réseaux, puis cloud)                          |
+| 2010      | Musique assistée par ordinateur (MAO) : Signal Flow, Liège                                                           |
+| 2005–2006 | **Cisco CCNA** : Technothèque, Liège                                                                                 |
 | 2003–2004 | Formations courtes à Technobel : conception de réseaux Wi-Fi Cisco, serveur de fichiers Samba, création de sites web |
-| 2001–2002 | Développeur Internet : STE-Formation |
-| 2000–2003 | Graduat en informatique : ECI, Liège (interrompu en 3e année) |
-| 1999 | CESS, section audiovisuel : IATA, Namur |
+| 2001–2002 | Développeur Internet : STE-Formation                                                                                 |
+| 2000–2003 | Graduat en informatique : ECI, Liège (interrompu en 3e année)                                                        |
+| 1999      | CESS, section audiovisuel : IATA, Namur                                                                              |
 
 ---
 
 ## `$ locale -a`
 
-| Langue | Niveau |
-|---|---|
-| Français | Langue maternelle |
-| Anglais | Lecture et écriture techniques : bon niveau. Oral : limité, en progression active |
+| Langue   | Niveau                                                                            |
+| -------- | --------------------------------------------------------------------------------- |
+| Français | Langue maternelle                                                                 |
+| Anglais  | Lecture et écriture techniques : bon niveau. Oral : limité, en progression active |
 
 ---
 

@@ -7,7 +7,7 @@ System & Network Administrator — Cloud focus · Liège, Belgium 🇧🇪
 
 #### 🐧 Running on Fedora 44 as my daily driver
 
-- Current config
+- 🖥️ Current config
   - Unbound DNS resolving in DOH and serving locally with DOT
   - Using Hagezi lists (<https://github.com/hagezi/dns-blocklists>) to filter traffic
   - Samba server as file server (will soon be as AD DC)
