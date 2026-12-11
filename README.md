@@ -1,4 +1,4 @@
-## Hi, I'm Nicolas :atom:
+## Hi, I'm Nicolas [Badge](https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge)
 
 ```text
 $ whoami
