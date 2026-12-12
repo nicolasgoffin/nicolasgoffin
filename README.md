@@ -1,4 +1,4 @@
-## Hi, I'm Nicolas ![Badge](https://img.shields.io/badge/ReadyToWork-brightgreen?style=for-the-badge)
+## Hi, I'm Nicolas ![Badge](https://img.shields.io/badge/Build-ReadyToWork-brightgreen?style=for-the-badge)
 
 ```text
 $ whoami
